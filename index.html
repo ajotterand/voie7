@@ -162,15 +162,15 @@ const hash=(a,b)=>{let h=Math.imul(a,73856093)^Math.imul(b,19349663);h=Math.imul
 function cv(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;return[c,c.getContext('2d')]}
 const ss={get(k){try{return JSON.parse(sessionStorage.getItem(k))}catch(e){return null}},set(k,v){try{sessionStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const TEAM=[
- {name:'Alexandre',photo:'faces/alexandre.jpg',hair:'#8a6238',style:'short',top:'#27304a',shirt:'#f2f2f2',bottom:'#232a3d'},
- {name:'Elizaveta',photo:'faces/elizaveta.jpg',hair:'#4b3122',style:'long',top:'#1d1d21',shirt:'#111114',scarf:'#f0d76a',bottom:'#1d1d21'},
- {name:'Juliette',photo:'faces/juliette.jpg',hair:'#4a3226',style:'long',top:'#8a8782',shirt:'#15151a',bottom:'#15151a'},
- {name:'Lara',photo:'faces/lara.jpg',hair:'#d8c08c',style:'long',top:'#ece4d0',shirt:'#ffffff',bottom:'#e4dccb'},
- {name:'Laura',photo:'faces/laura.jpg',hair:'#2a1c16',style:'long',top:'#18181b',shirt:'#f3f1ee',bottom:'#18181b'},
- {name:'Marina',photo:'faces/marina.jpg',hair:'#241a17',style:'long',top:'#5a5d61',bottom:'#5a5d61',skirt:true},
- {name:'Michel',photo:'faces/michel.jpg',hair:'#8f8a85',style:'short',top:'#756f64',shirt:'#e6dfe6',bottom:'#2b3a55'},
- {name:'Numa',photo:'faces/numa.jpg',hair:'#3a2a20',style:'short',top:'#262b36',shirt:'#f2f2f2',tie:'#4a7fd6',bottom:'#20242d'},
- {name:'Tristan',photo:'faces/tristan.jpg',hair:'#1e1712',style:'curly',top:'#cfc6b6',bottom:'#1b1b1e'}];
+ {name:'Alexandre',photo:'alexandre.jpg',hair:'#8a6238',style:'short',top:'#27304a',shirt:'#f2f2f2',bottom:'#232a3d'},
+ {name:'Elizaveta',photo:'elizaveta.jpg',hair:'#4b3122',style:'long',top:'#1d1d21',shirt:'#111114',scarf:'#f0d76a',bottom:'#1d1d21'},
+ {name:'Juliette',photo:'juliette.jpg',hair:'#4a3226',style:'long',top:'#8a8782',shirt:'#15151a',bottom:'#15151a'},
+ {name:'Lara',photo:'lara.jpg',hair:'#d8c08c',style:'long',top:'#ece4d0',shirt:'#ffffff',bottom:'#e4dccb'},
+ {name:'Laura',photo:'laura.jpg',hair:'#2a1c16',style:'long',top:'#18181b',shirt:'#f3f1ee',bottom:'#18181b'},
+ {name:'Marina',photo:'marina.jpg',hair:'#241a17',style:'long',top:'#5a5d61',bottom:'#5a5d61',skirt:true},
+ {name:'Michel',photo:'michel.jpg',hair:'#8f8a85',style:'short',top:'#756f64',shirt:'#e6dfe6',bottom:'#2b3a55'},
+ {name:'Numa',photo:'numa.jpg',hair:'#3a2a20',style:'short',top:'#262b36',shirt:'#f2f2f2',tie:'#4a7fd6',bottom:'#20242d'},
+ {name:'Tristan',photo:'tristan.jpg',hair:'#1e1712',style:'curly',top:'#cfc6b6',bottom:'#1b1b1e'}];
 const COLORS=['#2b6fd6','#1f9e89','#f2a33a','#7a4fd6','#e2553b','#3a8f3a','#0f7fa8','#8d6e63','#c2185b'];
 const ini=n=>(n||'?').trim().split(/[\s-]+/).filter(Boolean).map(w=>w[0]).slice(0,2).join('').toUpperCase()||'?';
 
